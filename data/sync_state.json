@@ -1,6 +1,6 @@
 {
   "username": "rami9191",
-  "last_sync_ms": 1795889853788,
+  "last_sync_ms": 1795893317962,
   "known_game_ids": [
     "0noOtsVC",
     "1E7qgeIG",
@@ -57,7 +57,7 @@
     "zyqeKSjZ"
   ],
   "note": "Incremental archive includes three manually recorded games from 2026-11-24; baseline remains separate and immutable.",
-  "last_sync_utc": "2026-11-28T18:17:33.788804+00:00",
+  "last_sync_utc": "2026-11-28T19:15:17.962855+00:00",
   "last_added_count": 0,
   "baseline_ids_seeded": 50
 }
